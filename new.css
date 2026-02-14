@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+nav{
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+.ham{
+    height: 20px;
+}
+.heart{
+height:60px;
+}
+h2{
+     font-family: "Pacifico", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 48px;
+  align-self:  center;
+      justify-self: center;
+}
+h2 span{
+      font-family: "Noto Nastaliq Urdu", serif;
+      
+}
+button{
+     height: 50px;
+    width: 70%;
+    border-radius: 20px;
+    outline: none;
+    border: 0;
+    background-color:#BD1E44;
+    color: white;
+    font-size: 2rem;
+      align-self:  center;
+      justify-self: center;
+margin-top: 20px;
+}
+.button a{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+align-items: center;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+section img{
+    height: 350px;
+}
+.world{
+    height:60px;
+    position: absolute;
+}
+.world:nth-child(1){
+    top: 200px;
+ left: 20px;
+ transform: rotate(-30deg);
+}
+.world:nth-child(2){
+    top: 120px;
+ right: 20px;
+ transform: rotate(20deg);
+}
+.world:nth-child(3){
+    top: 300px;
+ left: 30px;
+ transform: rotate(-40deg);
+}
+.world:nth-child(4){
+    top: 300px;
+ right: 30px;
+ transform: rotate(40deg);
+}

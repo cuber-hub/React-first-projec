@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+nav{
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+.ham{
+    height: 20px;
+}
+.heart{
+height: 60px;
+}
+.teddy{
+    height:350px ;
+      animation: float 3s ease-in-out infinite;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+     font-family: "Pacifico", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 48px;
+  color: #BD1E44;
+  
+}
+.container
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    justify-self: center;
+    top: 330px;
+    line-height: 1.4;
+}
+h3{
+     font-family: "Plus Jakarta Sans", sans-serif;
+}
+p{
+      font-family: "Plus Jakarta Sans", sans-serif;
+}
+button{
+    height: 50px;
+    width: 70%;
+    border-radius: 20px;
+    outline: none;
+    border: 0;
+    background-color:#BD1E44;
+    color: white;
+    font-size: 2rem;
+}
+.button a{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.button{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    position: absolute;
+    width: 100%;
+    align-self: center;
+    top:570px ;
+    gap: 10px;
+}
+.button button{
+    align-self: center;
+    justify-self: center;
+}
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.red{
+    height: 100px;
+    width: 100%;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
